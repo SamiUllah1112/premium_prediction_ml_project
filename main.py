@@ -6,7 +6,6 @@ import streamlit as st
 import pandas as pd
 from pridiction_helper import predict
 
-<<<<<<< HEAD
 import streamlit as st
 
 # 1️⃣ Page config FIRST
@@ -36,10 +35,6 @@ st.markdown("""
 # 3️⃣ THEN your app UI starts
 st.title("💊 Health Insurance Premium Predictor")
 
-=======
-st.title("Healthcare Premium Prediction App")
-st.header("Enter Customer Details")
->>>>>>> 6898a8f7cb74512e2cae5a58c27c55d050702009
 categorical_options = {
     'Gender': ['Male', 'Female'],
     'Marital Status': ['Unmarried', 'Married'],
